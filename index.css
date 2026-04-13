@@ -380,8 +380,6 @@ section{
         align-items: center;
         text-align: center;
     }
-    .home-img{
-        width: 52vw;
     }
     .about{
         flex-direction: column-reverse;
