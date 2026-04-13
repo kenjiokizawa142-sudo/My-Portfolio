@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Porfolio Website</title>
+    <link rel="stylesheet" href="index.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <header class="header">
+        <a href="" class="logo">Kenji <span>Okizawa</span></a>
+
+        <i class="bx bx-menu"  id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-content">
+            <h1>Hi, It's <span>Kenji</span></h1>
+            <h3>I'm a <span> Frontend Developer</span></h3>
+            <p>
+                A third-year BS Information Technology student. I specialize in building responsive and user-friendly web interfaces using HTML, CSS, and JavaScript, with basic experience in React.I'm passionate about improving my skills and continuously learning modern web technologies. Currently, I'm seeking opportunities where I can apply my knowledge, grow as a developer, and contribute to real-world projects.
+            </p>
+
+            <div class="social-icons">
+                <a href="#">
+                    <i class = "bx bxl-github"></i>
+                </a>
+                <a href="#">
+                    <i class ="bx bxl-linkedin-square"></i>
+                </a>
+                <a href="#">
+                    <i class ="bx bxl-instagram-alt"></i>
+                </a>
+                <a href="#">
+                    <i class ="bx bxl-twitter"></i>
+                </a>
+            </div>
+
+            <div class="btn-group">
+                <a href="#" class="btn">Hire</a>
+                <a href="#contact" class="btn">Contact</a>
+            </div>
+        </div>
+        <div class="home-img">
+            <img src="image.jpg" alt="">
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="image.jpg" alt="">
+        </div>
+
+        <div class="about-content">
+            <h2>About <span>Me</span></h2>
+            <p>
+                I started my journey in web development as a curious IT student who wanted to understand how websites work. Over time, I developed a strong interest in frontend development, focusing on creating clean, responsive, and user-friendly interfaces.
+                Through my studies and personal practice, I've worked with HTML, CSS, and JavaScript, and I'm currently expanding my skills in React. I enjoy the process of turning ideas into real, functional websites and continuously challenging myself to improve.
+                As I grow in this field, my goal is to gain real-world experience, learn from experienced developers, and contribute to meaningful projects that make an impact.
+            </p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <h2 class="heading">Services</h2>
+
+        <div class="services-container">
+            <div class="service-box">
+                <div class="service-info">
+                  <i class="bx bxs-devices"></i>
+                  <h4>UI Implementation</h4>
+                  <p>
+                    I convert design mockups (Figma or similar) into functional and visually accurate web interfaces, ensuring consistency and responsiveness.
+                  </p>  
+                </div>
+            </div>
+
+            <div class="service-box">
+                <div class="service-info">
+                  <i class="bx bx-code"></i>
+                  <h4>Frontend Development</h4>
+                  <p>
+                    I build responsive and user-friendly websites using HTML, CSS, and JavaScript. I focus on clean design, accessibility, and smooth user experience across different devices.
+                  </p>  
+                </div>
+            </div>
+
+            <div class="service-box">
+                <div class="service-info">
+                  <i class="bx bx-atom"></i>
+                  <h4>Basic React Development</h4>
+                  <p>
+                    I create simple interactive web applications using React, focusing on reusable components and clean structure while continuously improving my skills.
+                  </p>  
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact</h2>
+        <form action="">
+            <div class="input-group">
+                <div class="input-box">
+                    <input type="text" placeholder="Full Name" id="fullname">
+                    <input type="email" placeholder="Email" id="email">
+                </div>
+                <div class="input-box">
+                    <input type="number" placeholder="Phone Number" id="number">
+                    <input type="text" placeholder="Subject" id="subject">
+                </div>
+            </div>
+            <div class="input-group-2">
+                <textarea name="" id="text" cols="30" rows="10" placeholder="Your Message"></textarea>
+                <input type="submit" value="Send Message" class="btn">
+            </div>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <div class="social-icons">
+                <a href="#">
+                    <i class = "bx bxl-github"></i>
+                </a>
+                <a href="#">
+                    <i class ="bx bxl-linkedin-square"></i>
+                </a>
+                <a href="#">
+                    <i class ="bx bxl-instagram-alt"></i>
+                </a>
+                <a href="#">
+                    <i class ="bx bxl-twitter"></i>
+                </a>
+            </div>
+
+            <ul class="list">
+                <li>
+                    <a href="#">FAQ</a>
+                </li>
+                <li>
+                    <a href="#services">Services</a>
+                </li>
+                <li>
+                    <a href="#about">About Me</a>
+                </li>
+                <li>
+                    <a href="contact">Contact</a>
+                </li>
+            </ul>
+
+            <p class="copyright">
+                @ Kenji Okizawa | All Rights Reserved
+            </p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
