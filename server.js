@@ -11,7 +11,7 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 
 app.get("/", (req, res) => {
-  res.sendFile(path.join(__dirname, "indx.html"));
+  res.sendFile(path.join(__dirname, "index.html"));
 });
 
 app.post("/send", async (req, res) => {
